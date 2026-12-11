@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fx-invoice-lab"
+version = "0.1.0"
+description = "Compare fixed local-currency invoice quotes with hedged foreign invoices."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+fx-invoice = "fx_invoice:main"
+fx-invoice-batch = "fx_invoice_batch:main"
+
+[tool.setuptools]
+py-modules = ["fx_invoice", "fx_invoice_batch"]
